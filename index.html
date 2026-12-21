@@ -6,196 +6,83 @@
   <title>HAND EMBROIDERY CLOTHES</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #0b1120;
-      color: #ffffff;
-      line-height: 1.5;
-    }
-
-    /* Top Navbar */
-    .navbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 16px 6%;
-      background: #070b14;
-      border-bottom: 1px solid #1e293b;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .brand {
-      font-size: 20px;
-      font-weight: bold;
-      letter-spacing: 0.5px;
-      color: #38bdf8;
-    }
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-    .nav-links a {
-      color: #cbd5e1;
-      text-decoration: none;
-      font-size: 14px;
-    }
-    .nav-links a:hover { color: #ffffff; }
-    .nav-phone {
-      color: #e2e8f0;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    /* Hero Section */
-    .hero {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 40px;
-      padding: 60px 6%;
-      min-height: 82vh;
-      background: radial-gradient(circle at top right, #1e293b 0%, #0b1120 60%);
-      flex-wrap: wrap;
-    }
-    .hero-text {
-      flex: 1 1 420px;
-    }
-    .location {
-      font-size: 12px;
-      letter-spacing: 1.5px;
-      color: #94a3b8;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-    .hero-text h1 {
-      font-size: 48px;
-      line-height: 1.1;
-      margin-bottom: 18px;
-    }
-    .hero-text h1 span {
-      color: #38bdf8;
-      display: block;
-    }
-    .hero-text h1 .dot {
-      color: #ef4444;
-      display: inline;
-    }
-    .hero-text p {
-      color: #cbd5e1;
-      font-size: 16px;
-      max-width: 480px;
-      margin-bottom: 28px;
-    }
-    .btns {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      padding: 13px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 14px;
-      display: inline-block;
-    }
-    .btn-red {
-      background: #e11d48;
-      color: #ffffff;
-    }
-    .btn-outline {
-      border: 1px solid #475569;
-      color: #ffffff;
-    }
-
-    /* Right Side Showcase Image */
-    .hero-image {
-      flex: 1 1 360px;
-      text-align: center;
-    }
-    .hero-image img {
-      max-width: 100%;
-      border-radius: 16px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-      border: 1px solid #1e293b;
-    }
-
-    /* Contact Section */
-    .contact {
-      background: #070b14;
-      padding: 40px 6%;
-      text-align: center;
-      border-top: 1px solid #1e293b;
-    }
-    .contact h2 { margin-bottom: 12px; font-size: 24px; }
-    .contact p { color: #cbd5e1; font-size: 14px; margin: 6px 0; }
-    .contact a { color: #38bdf8; text-decoration: none; }
-
-    /* Floating WhatsApp Button */
-    .wa-float {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      background: #22c55e;
-      color: #ffffff;
-      padding: 14px 18px;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 14px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
-    }
-
-    @media (max-width: 768px) {
-      .hero-text h1 { font-size: 36px; }
-      .hero { padding: 40px 6%; }
-    }
+    body { font-family: Arial, sans-serif; background: #0b1120; color: #fff; line-height: 1.5; }
+    .navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 6%; background: #070b14; border-bottom: 1px solid #1e293b; flex-wrap: wrap; gap: 12px; }
+    .brand { font-size: 20px; font-weight: bold; color: #38bdf8; }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a, .nav-phone { color: #e2e8f0; text-decoration: none; font-size: 14px; }
+    .hero { display: flex; align-items: center; justify-content: space-between; gap: 36px; padding: 56px 6%; flex-wrap: wrap; }
+    .hero-text { flex: 1 1 380px; }
+    .hero-text h1 { font-size: 44px; margin-bottom: 14px; }
+    .hero-text p { color: #cbd5e1; margin-bottom: 24px; }
+    .btn { padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: bold; display: inline-block; background: #e11d48; color: #fff; }
+    .hero-image { flex: 1 1 360px; text-align: center; }
+    .hero-image img { max-width: 100%; border-radius: 14px; }
+    .section { padding: 56px 6%; border-top: 1px solid #1e293b; }
+    .section h2 { font-size: 28px; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card { background: #111827; border: 1px solid #1e293b; border-radius: 12px; padding: 16px; }
+    .card img { width: 100%; height: 260px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; }
+    .card a { color: #38bdf8; text-decoration: none; font-weight: bold; font-size: 14px; }
+    .about { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .about img { width: 110px; height: 110px; object-fit: cover; border-radius: 50%; background: #fff; }
+    footer { background: #070b14; padding: 32px 6%; text-align: center; color: #94a3b8; font-size: 14px; }
+    .wa-float { position: fixed; right: 20px; bottom: 20px; background: #22c55e; color: #fff; padding: 13px 18px; border-radius: 50px; text-decoration: none; font-weight: bold; }
   </style>
 </head>
 <body>
-
   <header class="navbar">
     <div class="brand">HAND EMBROIDERY CLOTHES</div>
     <nav class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#products">Collection</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="nav-phone" href="tel:+923211234567">0321-1234567</a>
   </header>
 
-  <section class="hero" id="home">
+  <section class="hero">
     <div class="hero-text">
-      <div class="location">Online Service • Pakistan</div>
-      <h1>
-        Hand Embroidery
-        <span>Clothes<span class="dot">.</span></span>
-      </h1>
-      <p>
-        We design and deliver custom hand embroidery clothes with fine thread work, traditional motifs, and modern styles. Order directly from Muhammad Saeed Anwar.
-      </p>
-      <div class="btns">
-        <a class="btn btn-red" href="https://wa.me/923211234567" target="_blank" rel="noopener">Order on WhatsApp</a>
-        <a class="btn btn-outline" href="#contact">Contact Details</a>
+      <h1>Hand Embroidery Clothes.</h1>
+      <p>Custom hand embroidery suits, dupattas, and bridal wear with online order service across Pakistan.</p>
+      <a class="btn" href="https://wa.me/923211234567?text=Assalam-o-Alaikum%2C%20mujhe%20hand%20embroidery%20clothes%20ka%20order%20karna%20hai" target="_blank" rel="noopener">Order on WhatsApp</a>
+    </div>
+    <div class="hero-image">
+      <img src="Gemini_Generated_Image_e2d468130aff2d29.jpeg" alt="HAND EMBROIDERY CLOTHES Banner" />
+    </div>
+  </section>
+
+  <section class="section" id="collection">
+    <h2>Collection</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="suit1.jpg" alt="Hand Embroidery Suit 1" />
+        <h3>Bridal Hand Work Suit</h3>
+        <a href="https://wa.me/923211234567?text=Bridal%20Hand%20Work%20Suit%20detail%20chahiye" target="_blank" rel="noopener">Order Design</a>
+      </div>
+      <div class="card">
+        <img src="suit2.jpg" alt="Hand Embroidery Suit 2" />
+        <h3>Festive Thread Suit</h3>
+        <a href="https://wa.me/923211234567?text=Festive%20Thread%20Suit%20detail%20chahiye" target="_blank" rel="noopener">Order Design</a>
       </div>
     </div>
+  </section>
 
-    <div class="hero-image" id="products">
-      <img src="Gemini_Generated_Image_e2d468130aff2d29.jpeg" alt="Hand Embroidery Clothes" />
+  <section class="section" id="about">
+    <h2>About</h2>
+    <div class="about">
+      <img src="owner-white.jpg" alt="Muhammad Saeed Anwar" />
+      <div>
+        <h3>Muhammad Saeed Anwar</h3>
+        <p>Online hand embroidery service • Email: Zzm455319@gmail.com • WhatsApp: 0321-1234567</p>
+      </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p><strong>Muhammad Saeed Anwar</strong></p>
-    <p>Phone / WhatsApp: <a href="tel:+923211234567">0321-1234567</a></p>
-    <p>Email: <a href="mailto:Zzm455319@gmail.com">Zzm455319@gmail.com</a></p>
-    <p>Address: Online Service</p>
-  </section>
+  <footer id="contact">
+    HAND EMBROIDERY CLOTHES • Muhammad Saeed Anwar • 0321-1234567 • Zzm455319@gmail.com
+  </footer>
 
   <a class="wa-float" href="https://wa.me/923211234567" target="_blank" rel="noopener">WhatsApp</a>
-
 </body>
 </html>
